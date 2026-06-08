@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking Keuangan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>💰 Tracking Keuangan Saya</h1>
+
+    <!-- bagian total -->
+    <div class="summary">
+        <div class="summary-box">
+            <h3>Total Saldo</h3>
+            <p id="total-saldo">Rp 0</p>
+        </div>
+        <div class="summary-box">
+            <h3>Total Pemasukan</h3>
+            <p id="total-pemasukan">Rp 0</p>
+        </div>
+        <div class="summary-box">
+            <h3>Total Pengeluaran</h3>
+            <p id="total-pengeluaran">Rp 0</p>
+        </div>
+    </div>
+
+    <!-- form tambah transaksi -->
+    <div class="form-tambah">
+        <h2>Tambah Transaksi</h2>
+
+        <div class="form-group">
+            <label for="input-tanggal">Tanggal</label>
+            <input type="date" id="input-tanggal">
+        </div>
+
+        <div class="form-group">
+            <label for="input-judul">Judul</label>
+            <input type="text" id="input-judul" placeholder="contoh: Beli makan siang">
+        </div>
+
+        <div class="form-group">
+            <label for="input-tipe">Tipe</label>
+            <select id="input-tipe">
+                <option value="pemasukan">Pemasukan</option>
+                <option value="pengeluaran">Pengeluaran</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="input-nominal">Nominal (Rp)</label>
+            <input type="number" id="input-nominal" placeholder="contoh: 50000">
+        </div>
+
+        <button id="btn-tambah">Tambah</button>
+    </div>
+
+    <!-- histori transaksi -->
+    <div class="histori">
+        <h2>Histori Transaksi</h2>
+        <div id="list-transaksi">
+            <p class="kosong">Belum ada transaksi.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.summary {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.summary-box {
+    flex: 1;
+    min-width: 150px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.summary-box h3 {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.summary-box p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#total-saldo {
+    color: #333;
+}
+
+#total-pemasukan {
+    color: green;
+}
+
+#total-pengeluaran {
+    color: red;
+}
+
+.form-tambah {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 1px solid #ddd;
+}
+
+.form-tambah h2 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 18px;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #555;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.histori {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.histori h2 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 18px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card.pemasukan {
+    border-left: 4px solid green;
+}
+
+.card.pengeluaran {
+    border-left: 4px solid red;
+}
+
+.card-info p {
+    font-size: 13px;
+    color: #777;
+    margin-top: 3px;
+}
+
+.card-info h4 {
+    font-size: 15px;
+    color: #333;
+}
+
+.card-nominal {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.card-nominal.pemasukan {
+    color: green;
+}
+
+.card-nominal.pengeluaran {
+    color: red;
+}
+
+.btn-hapus {
+    background-color: #e74c3c;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+.btn-hapus:hover {
+    background-color: #c0392b;
+}
+
+.kosong {
+    text-align: center;
+    color: #aaa;
+    font-size: 14px;
+    padding: 20px 0;
+}
+
+@media (max-width: 500px) {
+    .summary {
+        flex-direction: column;
+    }
+
+    .card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
